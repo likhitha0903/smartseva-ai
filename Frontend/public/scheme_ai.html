@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartSeva - Eligibility Prediction</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="shortcut icon" href="./assets/governance.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    :root{
+      --primary:   #ff671f;
+      --secondary: #046a38;
+      --accent:    #013369;
+      --bg:        #F3F4F6;
+      --text:      #1f2937;
+      --border:    #d1d5db;
+    }
+
+    /* page */
+    body{
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* Center container and fixed width */
+    .page-wrap{
+      display:flex;
+      justify-content:center;
+      padding:48px 16px;
+    }
+    .panel {
+      width: 780px;           /* fixed width as requested */
+      min-height: 560px;      /* fixed-ish height */
+      background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 100%);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(1,19,60,0.06);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .brand-row{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin-bottom:6px;
+    }
+    .brand-logo{
+      width:120px;height:40px;border-radius:8px; object-fit:cover;
+      background: linear-gradient(90deg,var(--primary),var(--accent));
+      display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;
+      box-shadow:0 4px 12px rgba(1,19,60,0.06);
+    }
+
+    h2.title{
+      margin:0;
+      color:var(--accent);
+      font-size:20px;
+      font-weight:800;
+      letter-spacing:0.2px;
+    }
+    p.subtitle{ margin:0;color:#6b7280;font-size:13px }
+
+    /* Input card */
+    .card-custom{
+      margin-top:18px;
+      border-radius:12px;
+      padding:18px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg,#ffffff,#fbfbfc);
+      box-shadow: 0 4px 18px rgba(1,19,60,0.03);
+    }
+
+    label.form-label{ font-weight:600; font-size:13px; color:#374151; }
+    .form-control, .form-select{ border-radius:8px; border:1px solid var(--border); }
+
+    .btn-primary-custom{
+      background: var(--primary);
+      border:none;
+      border-radius:10px;
+      padding:10px 20px;
+      font-weight:700;
+      color:#fff;
+      box-shadow: 0 6px 18px rgba(255,103,31,0.12);
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+    .btn-primary-custom:hover{ transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255,103,31,0.16); }
+
+    /* results area */
+    #results{
+      margin-top:16px;
+      min-height:160px;
+    }
+
+    .result-box{
+      border-radius:12px;
+      padding:16px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg,#fff,#fcfdff);
+      box-shadow: 0 10px 30px rgba(2,6,23,0.03);
+      animation: fadeUp .28s ease both;
+    }
+
+    .result-head{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+    }
+    .badge-suggestion{
+      background: rgba(1,51,105,0.06);
+      color: var(--accent);
+      padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px;
+      border:1px solid rgba(1,51,105,0.06);
+    }
+
+    .pill{
+      display:inline-block;padding:.4rem .6rem;border-radius:999px;border:1px solid var(--border);
+      background:#fff;margin-right:8px;margin-bottom:8px;font-weight:600;font-size:13px;
+    }
+
+    .muted{ color:#6b7280; font-size:13px; }
+
+    /* small details lists */
+    .scheme-item, .loan-item{
+      border-left:4px solid var(--border);
+      padding:10px 12px;
+      margin-bottom:8px;
+      border-radius:8px;
+      background:#fff;
+    }
+    .scheme-title{ font-weight:700; color:var(--secondary); }
+    .scheme-desc{ font-size:13px; color:#475569; margin:4px 0; }
+    .small-docs{ font-size:12px; color:#6b7280; }
+
+    /* error box */
+    .error-box{
+      border-radius:10px;padding:12px;background:#fff4f4;border:1px solid #ffd2d2;color:#a11d1d;font-weight:700;
+    }
+
+    /* animation */
+    @keyframes fadeUp {
+      from { transform: translateY(8px); opacity:0; }
+      to   { transform: translateY(0); opacity:1; }
+    }
+
+    /* responsive fallback */
+    @media (max-width:820px){
+      .panel{ width:100%; min-height:auto; padding:18px; }
+    }
+  </style>
+</head>
+<body>
+<!-- SMARTSEVA GLOBAL NAVBAR -->
+<nav class="navbar navbar-expand-md navbar-light bg-white sticky-top shadow-sm">
+  <div class="container-fluid">
+
+    <!-- LEFT: Brand -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html#home">
+      <img src="./assets/icon.png"
+           width="150" height="50" alt="SmartSeva" style="border-radius:8px;object-fit:cover;">
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- CENTER + RIGHT -->
+    <div class="collapse navbar-collapse" id="mainNav">
+
+      <!-- CENTER: main links -->
+      <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="index.html#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-3" href="aboutUs.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-3" href="./ourai.html">
+           OUR AI
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-3" href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-3" href="contactUs.html">Contact Us</a>
+        </li>
+      </ul>
+
+      <!-- RIGHT: language + auth -->
+      <div class="d-flex align-items-center gap-2 ms-md-0 ms-auto">
+       <!-- AUTH AREA -->
+      <div class="ms-1">
+
+  <div id="navAuthLoggedOut" class="dropdown">
+    <button class="btn btn-outline-primary dropdown-toggle py-1 px-3"
+            type="button" data-bs-toggle="dropdown">
+      Login
+    </button>
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="login.html">User Login</a></li>
+      <li><hr class="dropdown-divider"></li>
+      <li><a class="dropdown-item" href="adminlogin.html">Admin Login</a></li>
+    </ul>
+  </div>
+
+  <div id="navAuthLoggedIn" class="dropdown d-none">
+    <button class="btn btn-light dropdown-toggle d-flex align-items-center gap-2 py-1 px-2"
+            type="button" data-bs-toggle="dropdown">
+
+      <div id="navUserAvatar"
+           class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center"
+           style="width:32px;height:32px;font-size:.9rem;font-weight:700;">
+        U
+      </div>
+
+      <span id="navUserName" class="small fw-semibold">User</span>
+    </button>
+
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+      <li><a class="dropdown-item" href="dashboard.html">My Grievances</a></li>
+      <li><hr class="dropdown-divider"></li>
+      <li><button class="dropdown-item text-danger" id="btnNavLogout">Logout</button></li>
+    </ul>
+  </div>
+
+</div>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <!-- MAIN -->
+  <div class="page-wrap">
+    <div class="panel" role="main">
+
+      <div class="brand-row">
+        <div class="brand-logo">SmartSeva</div>
+        <div>
+          <h2 class="title">Eligibility Prediction</h2>
+          <p class="subtitle">Predict citizen schemes & loan eligibility based on input profile.</p>
+        </div>
+      </div>
+
+      <div class="card-custom">
+        <h5 style="color:var(--secondary); font-weight:800; margin-bottom:10px;">Enter Citizen Details</h5>
+
+        <div class="row g-3">
+
+          <div class="col-md-4">
+            <label class="form-label">Gender</label>
+            <select id="gender" class="form-select" aria-label="Gender select">
+              <option value="" disabled selected hidden >Select</option>
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Age</label>
+            <input type="number" id="age" class="form-control" placeholder="Eg:18" min="18" />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Annual Income (₹)</label>
+            <input type="number" id="income" class="form-control" placeholder="Income (can be 0)" min="0" />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Marital Status</label>
+            <select id="marital" class="form-select">
+    <option value="" disabled selected hidden>Select</option>
+    <option>Unmarried</option>
+    <option>Married</option>
+    <option>Widowed</option>
+    <option>Divorced</option>
+</select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Caste</label>
+            <select id="caste" class="form-select">
+              <option value="" disabled selected hidden>Select</option>
+              <option>General</option>
+              <option>OBC</option>
+              <option>SC</option>
+              <option>ST</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Disability</label>
+            <select id="disability" class="form-select">
+              <option value="" disabled selected hidden>Select</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="text-end mt-4">
+          <button class="btn btn-primary-custom" onclick="predict()">Predict Eligibility</button>
+        </div>
+      </div>
+
+      <!-- results placeholder -->
+      <div id="results" aria-live="polite"></div>
+
+    </div>
+  </div>
+
+<!-- FOOTER -->
+<footer id="contact" class="smart-footer mt-auto">
+  <div class="container-lg  py-5">
+
+    <div class="row g-4 align-items-start">
+
+      <!-- Brand + tagline -->
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-0 mb-3">
+          <div class=" d-flex align-items-center justify-content-center"></div>
+          <div>
+            <div class="fw-bold smart-footer-title">SmartSeva</div>
+            <div class="small text-muted">Citizen–first grievance platform</div>
+          </div>
+        </div>
+        <p class="small text-muted mb-3">
+          Close the loop between citizens and departments with<br> transparent, time-bound grievance resolution.
+        </p>
+
+        <!-- Mini "status" pills -->
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge smart-footer-pill">
+            <i class="bi bi-lightning-charge-fill me-1"></i> Real-time Tracking
+          </span>
+          <span class="badge smart-footer-pill">
+            <i class="bi bi-shield-check me-1"></i> Verified Grievances
+          </span>
+        </div>
+      </div>
+
+      <!-- Quick Nav -->
+      <div class="col-6 col-md-2">
+        <h6 class="smart-footer-heading mb-3">Navigate</h6>
+        <ul class="list-unstyled m-0 smart-footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./aboutUs.html">About Us</a></li>
+          <li><a href="./ourai.html">OUR AI</a></li>
+          <li><a href="./dashboard.html">Dashboard</a></li>
+          <li><a href="./contactUs.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="col-6 col-md-3">
+        <h6 class="smart-footer-heading mb-3">Support</h6>
+        <ul class="list-unstyled m-0 smart-footer-links">
+          <li><a href="#">Help & FAQs</a></li>
+          <li><a href="#">Citizen Charter</a></li>
+        </ul>
+
+        <div class="mt-3 small text-muted">
+          Email: <a href="mailto:smartsevaforpeople@gmail.com" class="smart-footer-inline-link">smartsevaforpeople@gmail.com</a><br>
+          Helpline: 1800-000-000
+        </div>
+      </div>
+
+      <!-- Newsletter + social -->
+      <div class="col-md-3">
+        <h6 class="smart-footer-heading mb-3">Stay in the loop</h6>
+        <p class="small text-muted mb-2">
+          Get updates on new features, dashboards and citizen tools.
+        </p>
+
+        <form class="smart-footer-form mb-3">
+          <div class="input-group">
+            <input type="email" class="form-control smart-footer-input"
+                   placeholder="Enter your email" aria-label="Email">
+            <button class="btn smart-footer-btn" type="button">
+              <i class="bi bi-send-fill"></i>
+            </button>
+          </div>
+        </form>
+
+        <div class="d-flex align-items-center gap-2 small text-muted mb-2">
+          <span>Follow:</span>
+          <div class="d-flex gap-2">
+            <a href="#" class="smart-footer-icon"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="smart-footer-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="smart-footer-icon"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom strip -->
+    <div class="smart-footer-bottom mt-4 pt-3 d-flex flex-column flex-md-col justify-content-center align-items-center gap-2">
+      <div class="small text-muted">
+        © 2025 SmartSeva. All rights reserved.
+      </div>
+      <div class="d-flex gap-3 small smart-footer-links m-0">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+  <!-- BOOTSTRAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    /*************************************************************************
+     * Schemes & Loans definitions (from your provided JSON). Used to render
+     * readable descriptions when showing prediction results.
+     *************************************************************************/
+    const SCHEMES = {
+      "Senior Citizen Pension": {
+        "description": "Monthly financial support for people aged 60 and above.",
+        "eligibility": "Age 60+, low or middle income.",
+        "documents": ["Aadhaar", "Age proof", "Bank details"]
+      },
+      "Health Insurance Scheme": {
+        "description": "Free or low-cost medical treatment in government hospitals.",
+        "eligibility": "Low income families or those included in government health lists.",
+        "documents": ["Aadhaar", "Ration/Income certificate"]
+      },
+      "The Pradhan Mantri Jan Dhan Yojana (PMJDY)": {
+        "description": "Zero-balance bank account with insurance and debit card benefits.",
+        "eligibility": "Any citizen above 10 years without a bank account.",
+        "documents": ["Aadhaar", "Passport photo"]
+      },
+      "Disability Pension": {
+        "description": "Monthly financial help for people with physical or mental disabilities.",
+        "eligibility": "Disability 40% or more, low income.",
+        "documents": ["Disability certificate", "Income certificate", "Aadhaar"]
+      },
+      "Minority Welfare Scholarship": {
+        "description": "Scholarship for Muslim, Christian, Sikh, Jain, Buddhist, Parsi students.",
+        "eligibility": "Minority community student, income < ₹2.5 lakh.",
+        "documents": ["Aadhaar", "Religion certificate", "Income certificate", "School/college ID"]
+      },
+      "State-Specific Women Welfare Scheme": {
+        "description": "State government financial support schemes for women.",
+        "eligibility": "Woman resident of that state, low/middle income.",
+        "documents": ["Aadhaar", "Address proof", "Bank details"]
+      },
+      "Shram Yogi Mandhan": {
+        "description": "Pension scheme for small workers like drivers, laborers, helpers.",
+        "eligibility": "Age 18–40, monthly income < ₹15,000.",
+        "documents": ["Aadhaar", "Bank details"]
+      },
+      "PMSBY": {
+        "description": "Accident insurance of ₹2 lakh for ₹12 per year.",
+        "eligibility": "Age 18–70 with a bank account.",
+        "documents": ["Aadhaar", "Bank auto-debit consent"]
+      },
+      "Suraksha Bima": {
+        "description": "Low-premium accidental insurance for individuals.",
+        "eligibility": "18–70 years old with active bank account.",
+        "documents": ["Aadhaar", "Bank details"]
+      },
+      "Ladli Laxmi / Girl Child Welfare": {
+        "description": "Government financial support for girl child education and welfare.",
+        "eligibility": "Girl child with family income below state limit.",
+        "documents": ["Birth certificate", "Parent Aadhaar", "Ration card"]
+      }
+    };
+
+    const LOANS = {
+      "PMEGP": {
+        "description": "Loan to start new small businesses with government subsidy up to 35%.",
+        "eligibility": "Age 18+, new business idea.",
+        "documents": ["Aadhaar", "Business plan", "Bank details"]
+      },
+      "CGTMSE": {
+        "description": "Collateral-free loan for small businesses (no need to keep property).",
+        "eligibility": "New or existing small business.",
+        "documents": ["Aadhaar", "Business proof", "Bank statements"]
+      },
+      "SIDBI MSME Loan": {
+        "description": "Loan for small industries, manufacturers, and traders.",
+        "eligibility": "Registered business, GST recommended.",
+        "documents": ["Business registration", "GST", "Aadhaar"]
+      },
+      "NBCFDC Loan": {
+        "description": "Loan for OBC category for business, education, or self-employment.",
+        "eligibility": "OBC certificate, income < ₹3 lakh.",
+        "documents": ["Caste certificate", "Income certificate", "Aadhaar"]
+      },
+      "Education Loan": {
+        "description": "Loan for education expenses in India or abroad.",
+        "eligibility": "Admission confirmed in school/college.",
+        "documents": ["Admission letter", "Aadhaar", "Parent ID"]
+      },
+      "Export Promotion Loan": {
+        "description": "Loan for businesses involved in exporting goods outside India.",
+        "eligibility": "Export business, IEC code.",
+        "documents": ["IEC", "Business registration", "Aadhaar"]
+      },
+      "Green / Renewable Energy Loan": {
+        "description": "Loan for solar panels, EVs, and renewable energy equipment.",
+        "eligibility": "Individuals or businesses installing green energy devices.",
+        "documents": ["Aadhaar", "Equipment quotation"]
+      },
+      "PM Mudra (Shishu)": {
+        "description": "Loan for starting very small businesses (₹50,000 limit).",
+        "eligibility": "Small vendor or new business.",
+        "documents": ["Aadhaar", "Address proof"]
+      },
+      "Stand-Up India Loan": {
+        "description": "Loan for SC/ST/Women entrepreneurs to start a business.",
+        "eligibility": "SC/ST or Woman, new business only.",
+        "documents": ["Caste certificate", "Business plan", "Aadhaar"]
+      },
+      "PM SVANidhi Loan": {
+        "description": "Loan for street vendors like fruit sellers, tea stalls, and carts.",
+        "eligibility": "Street vendor certificate, age 18+.",
+        "documents": ["Vendor ID", "Aadhaar", "Bank account"]
+      }
+    };
+
+    /*************************************************************************
+     * Main prediction function (keeps your original algorithm and structure,
+     * but adds input validations and graceful handling).
+     *************************************************************************/
+    async function predict(){
+      // read inputs
+      const gender     = document.getElementById("gender").value.trim();
+      const ageRaw     = document.getElementById("age").value;
+      const incomeRaw  = document.getElementById("income").value;
+      const marital    = document.getElementById("marital").value.trim();
+      const caste      = document.getElementById("caste").value.trim();
+      const disability = document.getElementById("disability").value.trim();
+
+      // results box
+      const resultsEl = document.getElementById("results");
+      resultsEl.innerHTML = ""; // clear previous
+
+      // Input validation: require all fields selected / filled
+      const errors = [];
+
+      if(!gender) errors.push("Please select Gender.");
+      if(!ageRaw && ageRaw !== "0") errors.push("Please enter Age.");
+      if(!marital) errors.push("Please select Marital Status.");
+      if(!caste) errors.push("Please select Caste.");
+      if(!disability) errors.push("Please select Disability.");
+      if(incomeRaw === "" || incomeRaw === null || typeof incomeRaw === "undefined") errors.push("Please enter Income (0 is allowed).");
+
+      // parse numbers
+      const age = Number(ageRaw);
+      const income = Number(incomeRaw);
+
+      // numeric edge cases
+      if(!isNaN(age)){
+        if(!Number.isFinite(age) || age < 17) errors.push("Age must be greater than 17.");
+      }
+      if(!isNaN(income)){
+        if(!Number.isFinite(income) || income < 0) errors.push("Income must be a number equal to or greater than 0.");
+      }
+
+      // if any error — show and return
+      if(errors.length){
+        resultsEl.innerHTML = `
+          <div class="result-box">
+            <div class="error-box">
+              ${errors.map(e => `<div>• ${escapeHtml(e)}</div>`).join("")}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // show a subtle loading placeholder
+      resultsEl.innerHTML = `
+        <div class="result-box" style="display:flex;align-items:center;gap:12px;">
+          <div style="width:46px;height:46px;border-radius:10px;background:linear-gradient(180deg,var(--primary),var(--accent)); display:flex;align-items:center;justify-content:center;color:white;font-weight:800;box-shadow:0 8px 20px rgba(1,19,60,0.06);">
+            <i class="bi bi-gear-fill" style="font-size:20px"></i>
+          </div>
+          <div>
+            <div style="font-weight:700;color:var(--accent)">Finding the best match...</div>
+            <div class="muted" style="margin-top:4px">Comparing with dataset — this runs locally on your browser.</div>
+          </div>
+        </div>
+      `;
+
+      // attempt to load converted.json (keeps your structure)
+      let dataset;
+      try {
+        const resp = await fetch("converted.json", {cache: "no-store"});
+        if(!resp.ok) throw new Error("Failed to load converted.json (HTTP " + resp.status + ")");
+        dataset = await resp.json();
+        if(!Array.isArray(dataset)) throw new Error("converted.json is not an array of records.");
+      } catch(err) {
+        resultsEl.innerHTML = `
+          <div class="result-box">
+            <div class="error-box">
+              Could not load <strong>converted.json</strong>. Make sure the file exists next to this HTML, is valid JSON, and contains the dataset array.<br/><br/>
+              Error: ${escapeHtml(err.message)}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // matching algorithm — preserved from your uploaded version, unchanged logic
+      let best = null;
+      let bestScore = -Infinity;
+
+      dataset.forEach(record => {
+        let score = 0;
+
+        // exact categorical matches
+        if (String(record.Gender) === gender) score++;
+        if (String(record.Marital_Status) === marital) score++;
+        if (String(record.Caste) === caste) score++;
+        if (String(record.Disability) === disability) score++;
+
+        // age similarity (0..1)
+        if(typeof record.Age === "number"){
+          score += 1 - Math.min(Math.abs(record.Age - age) / 100, 1);
+        }
+
+        // income similarity (scale)
+        if(typeof record.Income === "number"){
+          score += 1 - Math.min(Math.abs(record.Income - income) / 2000000, 1);
+        }
+
+        if(score > bestScore){
+          bestScore = score;
+          best = record;
+        }
+      });
+
+      // if no best found
+      if(!best){
+        resultsEl.innerHTML = `
+          <div class="result-box">
+            <div class="error-box">No matching record found in the dataset.</div>
+          </div>
+        `;
+        return;
+      }
+
+      // Compose display: extract schemes and loans from best record (strings)
+      const schemesRaw = String(best.Eligible_Schemes || "").trim();
+      const loansRaw = String(best.Eligible_Loans || "").trim();
+
+      // helper split and normalize
+      const splitList = (s) => {
+        if(!s) return [];
+        // handle comma separated, or comma+space; also "Not Eligible"
+        const normalized = s.replace(/\s+\/\s+/g, " / ").replace(/\s*,\s*/g, ",");
+        if(normalized.toLowerCase().includes("not eligible")) return [];
+        return normalized.split(",").map(x => x.trim()).filter(Boolean);
+      };
+
+      const schemesList = splitList(schemesRaw);
+      const loansList = splitList(loansRaw);
+
+      // render results — include short descriptions from SCHEMES and LOANS objects
+      let schemesHTML = "";
+      if(schemesList.length === 0){
+        schemesHTML = `<div class="muted">No public schemes matched for this profile.</div>`;
+      } else {
+        schemesHTML = schemesList.map(name => {
+          const meta = SCHEMES[name];
+          if(meta){
+            return `
+              <div class="scheme-item">
+                <div class="scheme-title">${escapeHtml(name)}</div>
+                <div class="scheme-desc">${escapeHtml(meta.description)}</div>
+                <div class="small-docs"><strong>Eligibility:</strong> ${escapeHtml(meta.eligibility)} &nbsp; • &nbsp; <strong>Documents:</strong> ${meta.documents.join(", ")}</div>
+              </div>
+            `;
+          } else {
+            return `<div class="scheme-item"><div class="scheme-title">${escapeHtml(name)}</div><div class="scheme-desc muted">Description not available</div></div>`;
+          }
+        }).join("");
+      }
+
+      let loansHTML = "";
+      if(loansList.length === 0){
+        loansHTML = `<div class="muted">No loans available / Not eligible.</div>`;
+      } else {
+        loansHTML = loansList.map(name => {
+          const meta = LOANS[name];
+          if(meta){
+            return `
+              <div class="loan-item">
+                <div class="scheme-title">${escapeHtml(name)}</div>
+                <div class="scheme-desc">${escapeHtml(meta.description)}</div>
+                <div class="small-docs"><strong>Eligibility:</strong> ${escapeHtml(meta.eligibility)} &nbsp; • &nbsp; <strong>Documents:</strong> ${meta.documents.join(", ")}</div>
+              </div>
+            `;
+          } else {
+            return `<div class="loan-item"><div class="scheme-title">${escapeHtml(name)}</div><div class="scheme-desc muted">Details not available</div></div>`;
+          }
+        }).join("");
+      }
+
+      // final output: include matched-record summary and details
+      resultsEl.innerHTML = `
+        <div class="result-box" role="region" aria-label="Prediction results">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px; margin-top:6px">
+            <div>
+              <div style="font-weight:700;color:var(--secondary);margin-bottom:8px">Schemes</div>
+              ${schemesHTML}
+            </div>
+            <div>
+              <div style="font-weight:700;color:var(--secondary);margin-bottom:8px">Loans</div>
+              ${loansHTML}
+            </div>
+          </div>
+
+          <div style="margin-top:10px" class="muted">
+            <strong>Note:</strong> This is a nearest-record match from dataset for quick guidance. For official confirmation, users must apply to the relevant department and submit required documents.
+          </div>
+        </div>
+      `;
+    }
+
+    /*************************************************************************
+     * Utilities
+     *************************************************************************/
+    function escapeHtml(s){
+      if(s === null || s === undefined) return "";
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+  </script>
+</body>
+</html>

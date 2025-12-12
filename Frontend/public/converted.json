@@ -1,0 +1,5002 @@
+[
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 1726805,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 24,
+    "Income": 873960,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 889541,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 1917013,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 305492,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 266926,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 41,
+    "Income": 971514,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 62,
+    "Income": 845333,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 25,
+    "Income": 263862,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 836541,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 1619387,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 63,
+    "Income": 1372448,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 29,
+    "Income": 1605076,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 77,
+    "Income": 1831097,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 35,
+    "Income": 1742306,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 1488616,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 910401,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 1835152,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 27,
+    "Income": 1091326,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 76,
+    "Income": 610056,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 42,
+    "Income": 1723197,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 71,
+    "Income": 1474344,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 19,
+    "Income": 1687650,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 52,
+    "Income": 288030,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 72,
+    "Income": 1919798,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 620446,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 1499189,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 1435727,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 795326,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 740598,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 71,
+    "Income": 1508176,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 39,
+    "Income": 403487,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 79,
+    "Income": 1607105,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 1016697,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 38,
+    "Income": 1463811,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 390380,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 1483436,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 1025434,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 46,
+    "Income": 899421,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 73,
+    "Income": 1681974,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 29,
+    "Income": 1361796,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 68,
+    "Income": 1910170,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 61,
+    "Income": 1171714,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 1213489,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 44,
+    "Income": 1906525,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 78,
+    "Income": 1541023,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 1225176,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 61,
+    "Income": 1916688,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 64,
+    "Income": 1259758,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 22,
+    "Income": 680606,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 1412385,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 66,
+    "Income": 1259138,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 64,
+    "Income": 1659451,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 1539918,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 80,
+    "Income": 663190,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 48,
+    "Income": 1225070,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 29,
+    "Income": 751149,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 392726,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 57,
+    "Income": 907943,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 52,
+    "Income": 952567,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 47,
+    "Income": 182492,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 277367,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 1794760,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 1140911,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 28,
+    "Income": 126723,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 618999,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 52,
+    "Income": 973288,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 21,
+    "Income": 1837658,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 714088,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 805919,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 46,
+    "Income": 1278887,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 1851672,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 66,
+    "Income": 327614,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 80,
+    "Income": 426546,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 26,
+    "Income": 1822421,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 78,
+    "Income": 1992812,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 1333011,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 64,
+    "Income": 849218,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 50,
+    "Income": 768965,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 43,
+    "Income": 1611605,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 39,
+    "Income": 1534972,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 64,
+    "Income": 1724687,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 488023,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 32,
+    "Income": 505290,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 62,
+    "Income": 889378,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 75,
+    "Income": 1699458,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 39,
+    "Income": 1624783,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 531144,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 27,
+    "Income": 1423592,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 984849,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 32,
+    "Income": 1909941,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 41,
+    "Income": 885974,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 75,
+    "Income": 1198033,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 46,
+    "Income": 261870,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, NBCFDC Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 1431446,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 41,
+    "Income": 1820312,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 24,
+    "Income": 821016,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 45,
+    "Income": 656843,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 1777859,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 478192,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 32,
+    "Income": 1315065,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 23,
+    "Income": 1504135,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 24,
+    "Income": 1295420,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 67,
+    "Income": 219234,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 43,
+    "Income": 964173,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 59,
+    "Income": 1009955,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 48,
+    "Income": 246336,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 53,
+    "Income": 1273845,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 752439,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 42,
+    "Income": 404201,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 1642519,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 31,
+    "Income": 1251166,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 76,
+    "Income": 1300897,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 38,
+    "Income": 1702294,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 67,
+    "Income": 1439410,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 21,
+    "Income": 1126987,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 27,
+    "Income": 1598391,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 477869,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 40,
+    "Income": 1593148,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 28,
+    "Income": 1580320,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 498427,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 251406,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 1139255,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 31,
+    "Income": 1851155,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 77,
+    "Income": 1634303,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 811407,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 68,
+    "Income": 172221,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 76,
+    "Income": 919969,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 36,
+    "Income": 784148,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 45,
+    "Income": 1255125,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 62,
+    "Income": 540333,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 1250829,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 1976005,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 992376,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 35,
+    "Income": 564875,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 718805,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 728156,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 50,
+    "Income": 1854753,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 34,
+    "Income": 516178,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 900815,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 264167,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 997647,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 39,
+    "Income": 1869869,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 45,
+    "Income": 51450,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 594330,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 65,
+    "Income": 1966809,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 29,
+    "Income": 422075,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 64,
+    "Income": 1254924,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 1104256,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 25,
+    "Income": 708203,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 26,
+    "Income": 1822287,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 518555,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 28,
+    "Income": 1279184,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 24,
+    "Income": 1887044,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 792015,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 53,
+    "Income": 164921,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 30,
+    "Income": 1965428,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 39,
+    "Income": 303365,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 1102070,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 1174635,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 63,
+    "Income": 391701,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 936181,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 344643,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 28,
+    "Income": 332631,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 1784017,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 811718,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 34,
+    "Income": 1184352,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 22,
+    "Income": 1498095,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 59,
+    "Income": 531406,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 45,
+    "Income": 716896,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 25,
+    "Income": 1212592,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 304675,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 21,
+    "Income": 431911,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 21,
+    "Income": 950078,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 1439887,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 1271960,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 654414,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 23,
+    "Income": 186529,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 1138142,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 1495014,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 71,
+    "Income": 139131,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Senior Citizen Pension, Health Insurance Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 1737037,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 638229,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 55,
+    "Income": 1476282,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 62,
+    "Income": 1007839,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 1219166,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 347081,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 60,
+    "Income": 1347429,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 77,
+    "Income": 1852281,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 72,
+    "Income": 449579,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 229464,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 1846589,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 25,
+    "Income": 1034430,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 26,
+    "Income": 1690639,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 23,
+    "Income": 303670,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) , Shram Yogi Mandhan, Suraksha Bima, Ladli Laxmi / Girl Child Welfare, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "PM Mudra (Shishu), Stand-Up India, PM SVANidhi Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 45,
+    "Income": 66521,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 888904,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 825060,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 1484065,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 813201,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 359366,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 475887,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 71,
+    "Income": 120981,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 74,
+    "Income": 181111,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 1830953,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 804933,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 30,
+    "Income": 1557835,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 19,
+    "Income": 740774,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 27,
+    "Income": 316076,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 76,
+    "Income": 1891678,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 68,
+    "Income": 1757890,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 69,
+    "Income": 1944456,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 1817543,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 20,
+    "Income": 1636128,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 77,
+    "Income": 1163385,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 1355915,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 1478299,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 906476,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 747294,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 67,
+    "Income": 1876500,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 67,
+    "Income": 1522770,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 1363794,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 439397,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 25,
+    "Income": 191785,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 20,
+    "Income": 573298,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 53,
+    "Income": 1593958,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 975642,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 76,
+    "Income": 844534,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 38,
+    "Income": 1532202,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 58,
+    "Income": 1041193,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 1961146,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 41,
+    "Income": 1679771,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 60,
+    "Income": 1423298,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 1707488,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 1738772,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 40,
+    "Income": 348501,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 37,
+    "Income": 618791,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 24,
+    "Income": 1750316,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 559689,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 71,
+    "Income": 1340302,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 66,
+    "Income": 145856,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 1307778,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 58,
+    "Income": 194324,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 1540141,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 1322980,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 1975839,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 55,
+    "Income": 1869248,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 28,
+    "Income": 401019,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 135893,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 31,
+    "Income": 1488147,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 1021660,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 34,
+    "Income": 63374,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) , Shram Yogi Mandhan, Suraksha Bima, Ladli Laxmi / Girl Child Welfare, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "PM Mudra (Shishu), Stand-Up India, PM SVANidhi Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 912202,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 992210,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 25,
+    "Income": 1864992,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 72,
+    "Income": 1845997,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 66,
+    "Income": 973510,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 56,
+    "Income": 481993,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 59,
+    "Income": 1279412,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 43,
+    "Income": 1434399,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 32,
+    "Income": 248182,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 31,
+    "Income": 763140,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 1853998,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 598170,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 542912,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 37,
+    "Income": 1222541,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 1495561,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 65,
+    "Income": 1770226,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 567459,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 66,
+    "Income": 1839233,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 1091329,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 45,
+    "Income": 1139820,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 489562,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 71,
+    "Income": 1676462,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 203037,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 29,
+    "Income": 956710,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 1322828,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 41,
+    "Income": 1865895,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 519644,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 643617,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 1347035,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 55317,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 1015254,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 80,
+    "Income": 1949466,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 47,
+    "Income": 1335757,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 46,
+    "Income": 430648,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 430057,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 519176,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 1236786,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 1033506,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 57,
+    "Income": 459928,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 25,
+    "Income": 292496,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 1096767,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 1279431,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 66,
+    "Income": 181777,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 777227,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 78,
+    "Income": 1511423,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 74,
+    "Income": 1090573,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 27,
+    "Income": 1077609,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 875665,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 1348180,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 40,
+    "Income": 791517,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 73,
+    "Income": 720493,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 67,
+    "Income": 814505,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 56,
+    "Income": 1407808,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 74,
+    "Income": 526033,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 46,
+    "Income": 1737640,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 65291,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 64,
+    "Income": 1169203,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 64,
+    "Income": 1323312,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 1602590,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 32,
+    "Income": 1011749,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 52742,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 71,
+    "Income": 111476,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 44,
+    "Income": 806996,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 30,
+    "Income": 1918253,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 59,
+    "Income": 945570,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 33,
+    "Income": 508040,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 283747,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 1760681,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 29,
+    "Income": 1367609,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 69,
+    "Income": 1168452,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 37,
+    "Income": 1135796,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 30,
+    "Income": 1137099,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 602779,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 73,
+    "Income": 1424265,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 72,
+    "Income": 765954,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 439502,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 39,
+    "Income": 957465,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 58,
+    "Income": 1824481,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 74,
+    "Income": 1557389,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 26,
+    "Income": 443432,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 1401840,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 49,
+    "Income": 912403,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 49,
+    "Income": 1263788,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 25,
+    "Income": 1909015,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 49,
+    "Income": 125104,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 1582496,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 34,
+    "Income": 1135369,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 77,
+    "Income": 1866278,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 600125,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 57,
+    "Income": 70742,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 68,
+    "Income": 1440873,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 45,
+    "Income": 1082738,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 137338,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 29,
+    "Income": 1362013,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 1821551,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 25,
+    "Income": 1608639,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 323318,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 19,
+    "Income": 1309124,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 605194,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 56,
+    "Income": 1397770,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 427488,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 25,
+    "Income": 356120,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) , Shram Yogi Mandhan, Suraksha Bima, Ladli Laxmi / Girl Child Welfare, Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "PM Mudra (Shishu), Stand-Up India, PM SVANidhi Loan, NBCFDC Loan, Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 18,
+    "Income": 96119,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) , Shram Yogi Mandhan, Suraksha Bima, Ladli Laxmi / Girl Child Welfare, Minority Welfare Scholarship, State-Specific Women Welfare Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "PM Mudra (Shishu), Stand-Up India, PM SVANidhi Loan, Education Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 60,
+    "Income": 1165055,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 1955400,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 548102,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 63,
+    "Income": 990126,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 56,
+    "Income": 987575,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 1475872,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 72,
+    "Income": 227514,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 66,
+    "Income": 1130494,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 55,
+    "Income": 794564,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 41,
+    "Income": 1405853,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 759776,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 937560,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 266665,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 55,
+    "Income": 1600741,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 59,
+    "Income": 585418,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 33,
+    "Income": 1974032,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 56,
+    "Income": 807306,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 73,
+    "Income": 747599,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 46,
+    "Income": 969893,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 58,
+    "Income": 1091556,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 41,
+    "Income": 645322,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 27,
+    "Income": 1835779,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 130818,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 73,
+    "Income": 744018,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 47,
+    "Income": 1929862,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 26,
+    "Income": 464141,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Education Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 27,
+    "Income": 741833,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 77,
+    "Income": 403906,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 57,
+    "Income": 1589807,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 68,
+    "Income": 374774,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 43,
+    "Income": 805911,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 78,
+    "Income": 287346,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 76,
+    "Income": 1998021,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 79,
+    "Income": 814489,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 40,
+    "Income": 1355449,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 308004,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 68,
+    "Income": 1995721,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 53,
+    "Income": 1770445,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 19,
+    "Income": 1104326,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 23,
+    "Income": 1043314,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 53,
+    "Income": 723311,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 32,
+    "Income": 869921,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 60,
+    "Income": 1476001,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 234539,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 56,
+    "Income": 214162,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Shram Yogi Mandhan, PMSBY, Disability Pension, Disability Pension",
+    "Eligible_Loans": "PMEGP, CGTMSE, SIDBI MSME Loan, NBCFDC Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 29,
+    "Income": 141667,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan, Education Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 1331546,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 33,
+    "Income": 1098102,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 52,
+    "Income": 1225487,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 51,
+    "Income": 673177,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 67,
+    "Income": 999602,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 1818577,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 50,
+    "Income": 1516663,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 65,
+    "Income": 1656260,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 35,
+    "Income": 362264,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) , Shram Yogi Mandhan, Suraksha Bima, Ladli Laxmi / Girl Child Welfare",
+    "Eligible_Loans": "PM Mudra (Shishu), Stand-Up India, PM SVANidhi Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 34,
+    "Income": 1021191,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 44,
+    "Income": 552515,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 46,
+    "Income": 1779707,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 1154097,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 1760117,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 735845,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 59,
+    "Income": 352352,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 844515,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 42,
+    "Income": 927237,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 54,
+    "Income": 1688929,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 42,
+    "Income": 1224792,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 32,
+    "Income": 1030859,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 21,
+    "Income": 861191,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 76,
+    "Income": 680826,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 77,
+    "Income": 606784,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 61,
+    "Income": 1676462,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 858185,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 22,
+    "Income": 1832012,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 34,
+    "Income": 1390389,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 76,
+    "Income": 520163,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 44,
+    "Income": 275173,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 577036,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 36,
+    "Income": 366513,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 47,
+    "Income": 1550216,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 33,
+    "Income": 733246,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 763726,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 32,
+    "Income": 713955,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 30,
+    "Income": 1963527,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 44,
+    "Income": 1539434,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 67,
+    "Income": 635418,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 18,
+    "Income": 893499,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 20,
+    "Income": 812588,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 1012861,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 39,
+    "Income": 1826800,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 1342729,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 31,
+    "Income": 713811,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 1064979,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 20,
+    "Income": 947804,
+    "Marital_Status": "Married",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 24,
+    "Income": 891908,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 1014483,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 79,
+    "Income": 1799806,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 23,
+    "Income": 1328401,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 232428,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 40,
+    "Income": 884967,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 43,
+    "Income": 231294,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 44,
+    "Income": 1649780,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 39,
+    "Income": 759617,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 75,
+    "Income": 163537,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 27,
+    "Income": 1003563,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 74,
+    "Income": 797103,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 55,
+    "Income": 55746,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 422938,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 73,
+    "Income": 1493167,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 69,
+    "Income": 1718789,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 58,
+    "Income": 1864118,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 221758,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 75,
+    "Income": 977698,
+    "Marital_Status": "Widowed",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 63,
+    "Income": 1157323,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 29,
+    "Income": 880356,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 65,
+    "Income": 281460,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Male",
+    "Age": 22,
+    "Income": 1845568,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 67,
+    "Income": 712831,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 36,
+    "Income": 870721,
+    "Marital_Status": "Unmarried",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 30,
+    "Income": 1652125,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 63,
+    "Income": 1669517,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 62,
+    "Income": 1875592,
+    "Marital_Status": "Unmarried",
+    "Caste": "SC",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 43,
+    "Income": 1667048,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 20,
+    "Income": 1391731,
+    "Marital_Status": "Widowed",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 71,
+    "Income": 1615924,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 70,
+    "Income": 435742,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 76,
+    "Income": 1960844,
+    "Marital_Status": "Unmarried",
+    "Caste": "OBC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme, Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 42,
+    "Income": 1159783,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 41,
+    "Income": 127196,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Not Eligible"
+  },
+  {
+    "Gender": "Female",
+    "Age": 79,
+    "Income": 1495823,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 61,
+    "Income": 778049,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 33,
+    "Income": 1554652,
+    "Marital_Status": "Widowed",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 36,
+    "Income": 1399691,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 20,
+    "Income": 858886,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 80,
+    "Income": 1601999,
+    "Marital_Status": "Divorced",
+    "Caste": "SC",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 19,
+    "Income": 1442397,
+    "Marital_Status": "Divorced",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 54,
+    "Income": 597272,
+    "Marital_Status": "Divorced",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 52,
+    "Income": 1897037,
+    "Marital_Status": "Married",
+    "Caste": "OBC",
+    "Disability": "No",
+    "Eligible_Schemes": "Minority Welfare Scholarship, State-Specific Women Welfare Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 46,
+    "Income": 282069,
+    "Marital_Status": "Unmarried",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 80,
+    "Income": 1791044,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 50,
+    "Income": 1855104,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "No",
+    "Eligible_Schemes": "The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 45,
+    "Income": 1808330,
+    "Marital_Status": "Married",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension",
+    "Eligible_Loans": "NBCFDC Loan, Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 70,
+    "Income": 1215486,
+    "Marital_Status": "Divorced",
+    "Caste": "General",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 73,
+    "Income": 461680,
+    "Marital_Status": "Married",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  },
+  {
+    "Gender": "Male",
+    "Age": 51,
+    "Income": 100590,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "Yes",
+    "Eligible_Schemes": "Disability Pension, The Pradhan Mantri Jan Dhan Yojana (PMJDY) ",
+    "Eligible_Loans": "NBCFDC Loan"
+  },
+  {
+    "Gender": "Female",
+    "Age": 72,
+    "Income": 1089692,
+    "Marital_Status": "Widowed",
+    "Caste": "ST",
+    "Disability": "No",
+    "Eligible_Schemes": "Senior Citizen Pension, Health Insurance Scheme",
+    "Eligible_Loans": "Export Promotion Loan, Green / Renewable Energy Loan"
+  }
+]

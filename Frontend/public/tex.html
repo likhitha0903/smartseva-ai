@@ -1,0 +1,41 @@
+<div class="video-card mb-3 shadow-lg rounded-3 overflow-hidden border-0">
+    <div class="position-relative">
+      <div class="video-frame rounded-top-3 overflow-hidden" style="position: relative; cursor: pointer;" id="videoContainer">
+        <video id="demoVideo" autoplay muted loop playsinline class="w-100" style="height: 220px; object-fit: cover;">
+          <source src="./assets/Process.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        
+        <!-- Video Overlay Controls -->
+        <div class="video-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-between p-3"
+             style="background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.3) 100%);">
+          
+          <!-- Top Badge -->
+          <div class="d-flex justify-content-between align-items-start">
+            <span class="badge bg-primary px-3 py-2" style="font-size: 0.75rem; border-radius: 20px;">
+              <i class="bi bi-robot me-1"></i>AI DEMO
+            </span>
+          </div>
+          
+          <!-- Center Play Button -->
+          <div class="d-flex justify-content-center align-items-center flex-grow-1">
+            <div class="play-btn-wrapper" id="playBtn">
+              <div class="play-btn bg-white bg-opacity-90 rounded-circle p-3 shadow-lg" 
+                   style="width: 70px; height: 70px; display: flex; align-items: center; justify-content: center; transition: all 0.3s;">
+                <i class="bi bi-play-fill text-primary fs-3"></i>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Bottom Info -->
+          <div class="d-flex justify-content-end text-white">
+            <div class="text-end">
+              <div class="badge bg-dark bg-opacity-75 px-2 py-1">
+                <i class="bi bi-arrows-fullscreen me-1"></i>Fullscreen
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
