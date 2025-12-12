@@ -151,7 +151,6 @@ async function handleGoogleSignup(response) {
     const data = await res.json();
 
     if (data.status === "success" && data.user) {
-        // alert("Google signup successful!");
         window.location.href = "index.html";
     } else {
         alert("Google signup failed!");
@@ -164,7 +163,7 @@ async function handleGoogleSignup(response) {
 
 <body>
 
-<!-- ✅ NAVBAR (UNCHANGED) -->
+<!--  NAVBAR (UNCHANGED) -->
 <nav class="navbar navbar-expand-md navbar-light bg-white sticky-top shadow-sm">
   <div class="container-fluid">
 
@@ -237,7 +236,7 @@ async function handleGoogleSignup(response) {
   </div>
 </nav>
 
-<!-- ✅ SIGNUP SECTION -->
+<!--  SIGNUP SECTION -->
 <div class="auth-wrapper">
   <div class="auth-card">
     <div class="auth-left">
@@ -399,7 +398,7 @@ async function handleGoogleSignup(response) {
   </div>
 </footer>
 
-<!-- ✅ JS -->
+<!--  JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <script>

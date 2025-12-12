@@ -23,7 +23,6 @@
       --border:    #d1d5db;
     }
 
-    /* page */
     body{
       background: var(--bg);
       color: var(--text);
@@ -39,8 +38,8 @@
       padding:48px 16px;
     }
     .panel {
-      width: 780px;           /* fixed width as requested */
-      min-height: 560px;      /* fixed-ish height */
+      width: 780px;           
+      min-height: 560px;     
       background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 100%);
       border-radius: 14px;
       border: 1px solid var(--border);
@@ -428,10 +427,8 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="app.js"></script>
   <script>
-    /*************************************************************************
-     * Schemes & Loans definitions (from your provided JSON). Used to render
-     * readable descriptions when showing prediction results.
-     *************************************************************************/
+    //   Schemes & Loans definitions (from your provided JSON). Used to render
+    //   readable descriptions when showing prediction results.
     const SCHEMES = {
       "Senior Citizen Pension": {
         "description": "Monthly financial support for people aged 60 and above.",
@@ -538,10 +535,8 @@
       }
     };
 
-    /*************************************************************************
-     * Main prediction function (keeps your original algorithm and structure,
-     * but adds input validations and graceful handling).
-     *************************************************************************/
+    //  Main prediction function (keeps your original algorithm and structure,
+    //  but adds input validations and graceful handling).
     async function predict(){
       // read inputs
       const gender     = document.getElementById("gender").value.trim();
@@ -738,9 +733,7 @@
       `;
     }
 
-    /*************************************************************************
-     * Utilities
-     *************************************************************************/
+    //   Utilities
     function escapeHtml(s){
       if(s === null || s === undefined) return "";
       return String(s)

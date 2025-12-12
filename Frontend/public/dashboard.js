@@ -1,6 +1,6 @@
-// =========================
-// 1. CHECK USER LOGIN
-// =========================
+
+// CHECK USER LOGIN
+
 async function loadUserDashboard() {
   try {
     const res = await fetch("http://localhost:9654/api/user/current", {
@@ -18,9 +18,7 @@ async function loadUserDashboard() {
   }
 }
 
-// =========================
-// 2. LOAD USER COMPLAINTS
-// =========================
+// LOAD USER COMPLAINTS
 async function loadMyComplaints() {
   try {
     const res = await fetch("http://localhost:9654/api/complaints/my", {
@@ -46,31 +44,31 @@ async function loadMyComplaints() {
   }
 }
 
-// =========================
-// 3. SUMMARY CARDS
-// =========================
+
+// SUMMARY CARDS
+
 function updateSummaryCounts(list) {
   const total = list.length;
   const progress = list.filter(c => c.status.toUpperCase() === "SENT TO DEPT").length;
   const resolved = list.filter(c => c.status.toUpperCase() === "RESOLVED").length;
 
   document.getElementById("totalCount").innerText = total;
-  document.getElementById("progressCount").innerText = progress; // this is now "Send to Department"
+  document.getElementById("progressCount").innerText = progress; 
   document.getElementById("resolvedCount").innerText = resolved;
 }
 
 
-// =========================
-// 4. RENDER ALL COMPLAINTS
-// =========================
+
+// RENDER ALL COMPLAINTS
+
 function renderAllComplaints(list) {
   const tbody = document.getElementById("table-all-body");
   tbody.innerHTML = list.map(rowTemplate).join("");
 }
 
-// =========================
-// 5. RENDER ONLY SEND_TO_DEPARTMENT
-// =========================
+
+// RENDER ONLY SEND_TO_DEPARTMENT
+
 function renderProgressComplaints(list) {
   const tbody = document.getElementById("table-progress-body");
   if (!tbody) return;
@@ -84,9 +82,9 @@ function renderProgressComplaints(list) {
 }
 
 
-// =========================
-// 6. RENDER ONLY RESOLVED
-// =========================
+
+// RENDER ONLY RESOLVED
+
 function renderResolvedComplaints(list) {
   const tbody = document.getElementById("table-resolved-body");
 
@@ -116,9 +114,9 @@ function renderResolvedComplaints(list) {
 }
 
         
-// =========================
-// 7. ROW TEMPLATE (ALL & send to department TABS)
-// =========================
+
+// ROW TEMPLATE (ALL & send to department TABS)
+
 function rowTemplate(c) {
   return `
     <tr>
@@ -146,37 +144,21 @@ function rowTemplate(c) {
     </tr>
   `;
 }
-// function getComplaintImage(c) {
-//   const baseURL = "http://localhost:9654"; 
-
-//   // if (c.resolutionImage && c.resolutionImage.trim() !== "") {
-//   //   return baseURL + c.resolutionImage; 
-//   // }
-//  if (c.status === "RESOLVED" && c.resolutionImage && c.resolutionImage.trim() !== "") {
-//     return baseURL + c.resolutionImage; 
-//   }
-//   switch (c.category) {
-//     case "Child": return `${baseURL}/pics/cl-nok.jpg`;
-//     case "Road": return `${baseURL}/pics/ph-nok.jpg`;
-//     case "Garbage": return `${baseURL}/pics/gb-nok.jpg`;
-//     default: return `${baseURL}/pics/default.png`;
-//   }
-// }
 
 function getComplaintImage(c) {
   const baseURL = "http://localhost:9654"; 
 
-  // 1️⃣ Show resolved image if status is RESOLVED
+  // Show resolved image if status is RESOLVED
   if (c.status === "RESOLVED" && c.resolutionImage && c.resolutionImage.trim() !== "") {
     return baseURL + c.resolutionImage; 
   }
 
-  // 2️⃣ Show uploaded image if available
+  //  Show uploaded image if available
   if (c.imageUrl && c.imageUrl.trim() !== "") {
     return `${baseURL}/uploads/${c.imageUrl}`;
   }
 
-  // 3️⃣ Otherwise, default image by category
+  // Otherwise, default image by category
   switch (c.category) {
     case "Child": return `${baseURL}/pics/cl-nok.jpg`;
     case "Road": return `${baseURL}/pics/ph-nok.jpg`;

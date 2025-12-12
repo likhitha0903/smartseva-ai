@@ -146,19 +146,6 @@
 
       <!-- RIGHT: language + auth -->
       <div class="d-flex align-items-center gap-2 ms-md-0 ms-auto">
-
-        <!-- Language dropdown -->
-        <!-- <div class="dropdown">
-          <button class="btn btn-light border dropdown-toggle py-1 px-2"
-                  id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-            Language
-          </button>
-          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
-            <li><button class="dropdown-item" type="button">English</button></li>
-            <li><button class="dropdown-item" type="button">हिंदी</button></li>
-            <li><button class="dropdown-item" type="button">తెలుగు</button></li>
-          </ul>
-        </div> -->
        <!-- AUTH AREA -->
       <div class="ms-1">
 
@@ -327,9 +314,7 @@
         <h6 class="smart-footer-heading mb-3">Support</h6>
         <ul class="list-unstyled m-0 smart-footer-links">
           <li><a href="#">Help & FAQs</a></li>
-          <!-- <li><a href="#">How SmartSeva Works</a></li> -->
           <li><a href="#">Citizen Charter</a></li>
-          <!-- <li><a href="#">Data & Privacy</a></li> -->
         </ul>
 
         <div class="mt-3 small text-muted">
@@ -399,25 +384,19 @@
 
       const data = await res.json();
       console.log("Fetched user:", data);
-
-      // 👇 IMPORTANT: Your real user object is inside data.user
       const user = data.user;
 
       const name = user.name || "SmartSeva User";
       const email = user.email || "Not available";
       const initial = name.trim().charAt(0).toUpperCase();
 
-      // --------------------------
       // LEFT CARD
-      // --------------------------
       document.getElementById("profileName").textContent = name;
       document.getElementById("profileEmail").textContent = email;
      
       document.getElementById("profileAvatar").textContent = initial;
 
-      // --------------------------
       // RIGHT CARD
-      // --------------------------
       document.getElementById("detailsName").textContent = name;
       document.getElementById("detailsEmail").textContent = email;
      

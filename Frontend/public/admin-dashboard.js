@@ -99,40 +99,12 @@ function renderComplaintsTable(complaints) {
     });
 }
 
-// Update complaint status
-// async function updateStatus(id, status) {
-//     try {
-//         const res = await fetch(`http://localhost:9654/api/complaints/update-status/${id}`, {
-//             method: "PATCH",
-//             headers: { "Content-Type": "application/json" },
-//             body: JSON.stringify({ status })
-//         });
 
-//         if (!res.ok) {
-//             const data = await res.json();
-//             alert("Failed to update status: " + (data.message || data.status));
-//             return;
-//         }
-
-//         // 🔥 If RESOLVED → send email
-//         if (status === "RESOLVED") {
-//             await fetch(`http://localhost:9654/api/complaints/send-email/${id}`, {
-//                 method: "POST"
-//             });
-//         }
-
-//         loadAllComplaints();
-
-//     } catch (err) {
-//         console.error("Error updating status:", err);
-//         alert("Error updating status. Check console.");
-//     }
-// }
 
 async function updateStatus(id, status) {
     try {
         if (status === "RESOLVED") {
-            // 1️⃣ Resolve complaint (sets status + resolutionImage)
+            // Resolve complaint (sets status + resolutionImage)
             const res = await fetch(`http://localhost:9654/api/complaints/resolve/${id}`, {
                 method: "PATCH"
             });
@@ -141,12 +113,12 @@ async function updateStatus(id, status) {
                 return;
             }
 
-            // 2️⃣ Send email to user
+            // Send email to user
             await fetch(`http://localhost:9654/api/complaints/send-email/${id}`, {
                 method: "POST"
             });
         } else {
-            // 3️⃣ Update other statuses
+            // Update other statuses
             const res = await fetch(`http://localhost:9654/api/complaints/update-status/${id}`, {
                 method: "PATCH",
                 headers: { "Content-Type": "application/json" },
@@ -159,7 +131,7 @@ async function updateStatus(id, status) {
             }
         }
 
-        // 4️⃣ Reload admin table so changes reflect
+        // Reload admin table so changes reflect
         loadAllComplaints();
 
     } catch (err) {

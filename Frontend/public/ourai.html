@@ -40,7 +40,7 @@
         color: var(--text);
       }
 
-      /* ======== AI HERO SECTION ======== */
+      /* AI HERO SECTION */
       #ai-hero {
         background: radial-gradient(circle at top, #ffffff, #e5edf5);
       }
@@ -78,7 +78,7 @@
         object-fit: cover;
       }
 
-      /* ======== AI PREDICT SECTION ======== */
+      /*  AI PREDICT SECTION  */
       #ai-predict-section {
         background: rgba(255, 255, 255, 0.9);
         border-top: 1px solid var(--border);
@@ -90,12 +90,12 @@
         background: rgba(255, 255, 255, 0.95);
         box-shadow: 0 20px 50px rgba(15, 23, 42, 0.15);
         padding: 1.8rem 1.5rem;
-        height: 100%; /* same height behaviour as video card */
+        height: 100%; 
       }
 
       .ai-video-card {
         max-width: 100%;
-        height: 100%; /* match height with form card */
+        height: 100%; 
         border-radius: 12px;
         overflow: hidden;
       }
@@ -310,12 +310,11 @@
       <div class="toast-body" id="toastMessage">
         <!-- Message goes here -->
       </div>
-      <!-- <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button> -->
-    </div>
+ </div>
   </div>
 </div>
     <main class="flex-grow-1 bg-white">
-     <!-- =============== AI HERO (shown first) =============== -->
+     <!--  AI HERO (shown first) -->
       <div id="lowSeverityMessage" class="alert alert-warning mt-3 d-none " style="border-radius: 10px;">
       </div>
 
@@ -325,13 +324,7 @@
     <h2 class="heading text-center mb-3 fw-bold" style="color:#013369;">
       SmartSeva AI Intelligence
     </h2>
-<!-- 
-    <p class="text-center text-muted mb-5" style="max-width:850px;margin:auto; font-size:1.05rem;">
 
-      SmartSeva uses advanced AI models to analyze grievances, detect civic issues, 
-      predict severity, and also help citizens discover eligible government schemes 
-      and financial assistance programs.
-    </p> -->
 <p class="text-center text-muted mb-5" style="max-width:100%;margin:auto; font-size:1.05rem;">
       SmartSeva leverages advanced artificial intelligence to support faster, more transparent 
       public service delivery. Our AI system analyzes images to understand civic issues such as 
@@ -391,7 +384,7 @@
 
   </div>
 </section>
-      <!-- =============== AI PREDICT + RAISE COMPLAINT (hidden until click) =============== -->
+      <!--  AI PREDICT + RAISE COMPLAINT (hidden until click)  -->
       <section id="ai-predict-section" class="py-5 d-none">
         <div class="container">
           <div class="mb-4 text-center">
@@ -734,9 +727,7 @@
         <h6 class="smart-footer-heading mb-3">Support</h6>
         <ul class="list-unstyled m-0 smart-footer-links">
           <li><a href="#">Help & FAQs</a></li>
-          <!-- <li><a href="#">How SmartSeva Works</a></li> -->
           <li><a href="#">Citizen Charter</a></li>
-          <!-- <li><a href="#">Data & Privacy</a></li> -->
         </ul>
 
         <div class="mt-3 small text-muted">
@@ -798,16 +789,14 @@
 
 
 <script>
-  /* =====================================================
-   BASIC SECTION ELEMENTS
-===================================================== */
+
+   //BASIC SECTION ELEMENTS
 const heroSection = document.getElementById("ai-overview");
 const predictSection = document.getElementById("ai-predict-section");
 const schemeSection = document.getElementById("scheme-ai-section");
 
-/* =====================================================
-   LOGIN CHECK
-===================================================== */
+   //LOGIN CHECK
+
 async function checkLogin() {
   try {
     const resp = await fetch("http://localhost:9654/api/user/current", {
@@ -822,9 +811,6 @@ async function checkLogin() {
   }
 }
 
-/* =====================================================
-   TOAST
-===================================================== */
 function showToast(message, type = "primary") {
   const toastEl = document.getElementById("smartToast");
   const toastBody = document.getElementById("toastMessage");
@@ -833,9 +819,7 @@ function showToast(message, type = "primary") {
   new bootstrap.Toast(toastEl, { autohide: false }).show();
 }
 
-/* =====================================================
-   UPLOAD + CAMERA
-===================================================== */
+   // UPLOAD + CAMERA
 const fileBtn = document.getElementById("fileBtn");
 const photoInput = document.getElementById("photoInput");
 const cameraBtn = document.getElementById("cameraBtn");
@@ -889,9 +873,9 @@ function stopCamera() {
 
 window.addEventListener("beforeunload", stopCamera);
 
-/* =====================================================
-   LOCATION
-===================================================== */
+
+  // LOCATION
+ 
 const locationInput = document.getElementById("manualLocation");
 
 function getUserLocation() {
@@ -916,9 +900,8 @@ function getUserLocation() {
   );
 }
 
-/* =====================================================
-   AI PREDICTION
-===================================================== */
+
+  //  AI PREDICTION
 const btnPredict = document.getElementById("btnPredict");
 const aiResultBox = document.getElementById("aiResult");
 const aiResultContent = document.getElementById("aiResultContent");
@@ -926,7 +909,7 @@ const btnSubmitComplaint = document.getElementById("btnSubmitComplaint");
 let aiPredictedCategory = null;
 let aiPredictedSeverity = null;
 
-/* ✅ Submit button should NOT show at the start */
+/*  Submit button should NOT show at the start */
 btnSubmitComplaint.style.display = "none";
 btnSubmitComplaint.disabled = true;
 
@@ -982,7 +965,7 @@ if (btnPredict)
       `;
       timeEstimateDiv.classList.remove("d-none");
 
-      /* ✅ ONLY NOW show submit button */
+      /*  ONLY NOW show submit button */
       btnSubmitComplaint.style.display = "inline-block";
       btnSubmitComplaint.disabled = false;
 
@@ -992,9 +975,7 @@ if (btnPredict)
     }
   });
 
-  /* =====================================================
-   COMPLAINT SUBMISSION
-===================================================== */
+  //  COMPLAINT SUBMISSION
 const complaintForm = document.getElementById("complaintForm");
 const descriptionEl = document.getElementById("description");
 
@@ -1047,9 +1028,8 @@ if (complaintForm)
     }
   });
 
-/* =====================================================
-   RAZORPAY DONATION
-===================================================== */
+  //  RAZORPAY DONATION
+
 console.log("Razorpay loaded…");
 
 const donateBtn = document.getElementById("donateBtn");
@@ -1079,9 +1059,8 @@ if (donateBtn)
     }
   });
 
-/* =====================================================
-   FULLSCREEN VIDEO
-===================================================== */
+  //  FULLSCREEN VIDEO
+
 document.addEventListener("DOMContentLoaded", function () {
   const videoContainer = document.getElementById("videoContainer");
   const demoVideo = document.getElementById("demoVideo");
@@ -1106,9 +1085,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
-/* =====================================================
-   GRIEVANCE SECTION LOAD
-===================================================== */
+  //  GRIEVANCE SECTION LOAD
+
 async function openGrievanceModel() {
   const loggedIn = await checkLogin();
 
@@ -1122,9 +1100,8 @@ async function openGrievanceModel() {
   predictSection.classList.remove("d-none");
 }
 
-/* =====================================================
-   SCHEME-AI ELIGIBILITY
-===================================================== */
+  //  SCHEME-AI ELIGIBILITY
+
 async function openSchemeModel() {
   const loggedIn = await checkLogin();
 
@@ -1136,9 +1113,7 @@ async function openSchemeModel() {
  window.location.href = "scheme_ai.html";
 }
 
-/* =====================================================
-   PREDICT SCHEME ELIGIBILITY
-===================================================== */
+  //  PREDICT SCHEME ELIGIBILITY
 
 </script>
 

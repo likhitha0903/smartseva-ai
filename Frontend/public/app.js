@@ -76,7 +76,6 @@ document.addEventListener('keydown', (e) => {
       // mapping step -> action
       function handleStep(step) {
         // targets in your raise-a-complaint form. These IDs come from your form page:
-        // #department (optional select), #description, #photoInput, #manualLocation, #complaintForm, #submitComplaint
         const department = document.getElementById('department');
         const description = document.getElementById('description');
         const photoInput = document.getElementById('photoInput');
@@ -141,15 +140,8 @@ document.addEventListener('keydown', (e) => {
         });
       });
 
-      // optional: show small tooltip-like feedback when action happens
-      // (already handled by highlight + focus; so not needed)
 
     })();
- 
-/* About section interactions & animations
-   - Counts up stat numbers when visible
-   - Reveals .reveal elements on scroll
-*/
 (function () {
   // simple intersection reveal
   const revealEls = document.querySelectorAll('#about .reveal');
@@ -283,21 +275,18 @@ document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 
       let currentLang = "en";
 
-      // helper: is this text worth translating?
+
       function shouldTranslateText(text) {
         if (!text) return false;
         const t = text.trim();
         if (!t) return false;
-        if (!/[A-Za-z]/.test(t)) return false;      // skip pure numbers / symbols
-        if (t.includes("@")) return false;          // skip emails
+        if (!/[A-Za-z]/.test(t)) return false;      
+        if (t.includes("@")) return false;         
         if (t.length < 2) return false;
         return true;
       }
 
-      // Collect all elements that are safe to auto-translate:
-      //  - only one child
-      //  - that child is a text node
-      //  - and text looks like normal text (not just numbers / email)
+
       const translatableEls = Array.from(document.querySelectorAll("body *"))
         .filter(el => {
           if (el.closest("script,style")) return false;
@@ -490,9 +479,7 @@ document.querySelectorAll('.lang-option').forEach(btn => {
   });
 });
 
- // ----------------------------
 // SESSION-BASED NAVBAR SYSTEM
-// ----------------------------
 async function loadNavbarAuth() {
   const loggedOutEl = document.getElementById("navAuthLoggedOut");
   const loggedInEl  = document.getElementById("navAuthLoggedIn");
@@ -538,8 +525,6 @@ document.getElementById("btnNavLogout")?.addEventListener("click", async () => {
 document.addEventListener("DOMContentLoaded", loadNavbarAuth);
 
 
-  // Optional: if you update localStorage from other scripts and want nav to react,
-  // you can call renderNavbarAuth() again after login/signup success.
 
 document.addEventListener("DOMContentLoaded", () => {
   const currentURL = window.location.pathname.split("/").pop().toLowerCase();
@@ -548,7 +533,6 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
     let href = link.getAttribute("href")?.toLowerCase() || "";
 
-    // normalize "./ourai.html" → "ourai.html"
     href = href.replace("./", "");
 
     // --- Case 1: Exact page match ---
@@ -577,7 +561,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
   if (!modal) return;
 
-  // 1️⃣ CHECK USER LOGIN STATUS
+  // CHECK USER LOGIN STATUS
   let user = null;
   try {
     const res = await fetch("http://localhost:9654/api/user/current", {
@@ -592,14 +576,14 @@ document.addEventListener("DOMContentLoaded", async function () {
     user = null;
   }
 
-  // 2️⃣ IF USER LOGGED IN → HIDE DISCLAIMER
+  //  IF USER LOGGED IN → HIDE DISCLAIMER
   if (user) {
     modal.classList.add("d-none");
     modal.setAttribute("aria-hidden", "true");
     return;
   }
 
-  // 3️⃣ SHOW DISCLAIMER FOR GUEST USERS
+  //  SHOW DISCLAIMER FOR GUEST USERS
   modal.classList.remove("d-none");
   modal.setAttribute("aria-hidden", "false");
 
